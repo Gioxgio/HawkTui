@@ -1,0 +1,10 @@
+CompileFlags:
+  Add:
+    - -Wall
+#    - -Wextra
+#    - -pedantic
+    - -std=c99
+Completion:
+  ArgumentLists: FullPlaceholders #clangd-20
+  HeaderInsertion: IWYU #clangd-21
+
